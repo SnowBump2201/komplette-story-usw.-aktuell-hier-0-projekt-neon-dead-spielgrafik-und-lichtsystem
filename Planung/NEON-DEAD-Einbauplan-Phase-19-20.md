@@ -4,7 +4,9 @@ Stand 28.12.2026. Ergänzt den Plan „Lebendige Welt, Waffen & neue Mechaniken�
 
 **Entscheidung:** Die bisherige Story bleibt (Wartungstechniker, Netz, Dr. Ilhan, Sektor 7, drei Enden). Aus dem Kael-Konzept kommen nur Mechaniken und Motive, die dazu passen.
 
-**Grundlage:** Dateien und Notizen bis 25.12.2026. Der heutige Code wurde nicht gelesen. Jede Aufgabe beginnt deshalb mit einem Blick in den vorhandenen Code.
+**Grundlage:** `Entwicklungsstand.md` vom 28.12.2026. Der Code selbst wurde nicht gelesen. Jede Aufgabe beginnt deshalb mit einem Blick in den vorhandenen Code.
+
+**Schon gebaut, aber nicht von Hand gespielt:** Akt 2, Rückweg und Akt 3 mit allen drei Enden (S2 bis S4), dazu S5 mit Schleichen, fünf Verstecken, Puls-Klopfen, falscher Durchsage und Zonenklang.
 
 ## Was übernommen wird
 
@@ -30,7 +32,7 @@ Stand 28.12.2026. Ergänzt den Plan „Lebendige Welt, Waffen & neue Mechaniken�
 
 ## Reihenfolge
 
-1. S2 bis S4 (Akt 2, Rückweg, Akt 3) und die Bildrate. Ohne Ende der Story wirkt keine späte Folge.
+1. Die Story einmal von Hand durchspielen, vom Aufzug bis zu einem Ende. Automatisch geprüft ist sie, gespielt noch nicht.
 2. 19.1, dann 19.2. Beide brauchen kaum neue Modelle.
 3. 19.3.
 4. 20.1, 20.2, 20.3, 20.4: Safehouse und Händler.
@@ -65,6 +67,9 @@ geprüft hast.
 
 ```
 AUFGABE 19.1: Gegner verlieren den Spieler, suchen ihn und geben irgendwann auf.
+Seit S5 vorhanden, nicht neu bauen: geducktes Schleichen mit Sichtweite je nach Licht, Lärm
+lockt zur Lärmquelle, fünf Verstecke. Offen ist vor allem: Wer schon jagt, verliert dich
+nicht. Punkt 3 und 4 deshalb nur prüfen und ergänzen.
 Zeig mir zuerst, welche Zustände Zombie und EnemyBase schon haben und was Noise und die
 Sicht heute können. Ergänze nur, was fehlt.
 
@@ -219,5 +224,5 @@ Fertig, wenn: Du überlegst, ob du es benutzt.
 - **Zu viel Sicherheit:** Unterschlupf, Händler und Schutz durch den Eigentakt nehmen Druck raus. Sinkt die Spannung im Test, zuerst Angebote und Heilung kürzen.
 - **Materialhaushalt:** Ausbau, Werkbank und Händler ziehen am selben Vorrat. Nach 20.2 und 20.3 die Behälter-Simulation neu laufen lassen.
 - **Stimmen:** Händler und Klinikszene brauchen Sprache. Mit Untertiteln muss alles ohne Ton lösbar sein.
-- **Leistung:** Am 24.12. lief der Kampf mit 13 bis 23 FPS. Neue Inhalte erst nach der Ursachensuche.
+- **Leistung:** Am 27.12. lief der Kampf mit rund 50 FPS, ohne Stadt und vor S5. Danach wurde die Bildrate laut Entwicklungsstand nicht mehr gemessen. Vor 19.1 neu messen.
 - **Umfang:** Sieben neue Aufgaben zusätzlich zu den offenen. Muss etwas weg, zuerst 20.4.
